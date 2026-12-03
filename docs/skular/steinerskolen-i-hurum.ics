@@ -5,28 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DKS Steinerskolen i Hurum
 X-WR-CALDESC:Den Kulturelle Skolesekken - program for Steinerskolen i Hurum
-LAST-MODIFIED:20261125T100056Z
-BEGIN:VEVENT
-UID:dks-482062@asker.dks
-DTSTART:20261125T110000Z
-DTEND:20261125T114500Z
-SUMMARY:Arkitektens alfabet (3. trinn)
-DESCRIPTION:KLASSER\\nSteinerskolen i Hurum: 3 (15)\\nTotalt: 15 elevar\\n\
- \nKONTAKT\\nSteinerskolen i Hurum\\n  Tlf: +47 32 79 21 90\\n  Jeanette Wa
- rd  +47 94 42 17 43  jeanette.ward@steinerskolen.no\\n\\nINFO\\nhttps://ww
- w.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?produksjon=21284
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p><b>KLASSER</b></p><p><b>Steinerskolen i Hurum:</b> 3 
- (15)<br><b>Totalt: 15 elevar</b></p><p><b>KONTAKT</b></p><p><b>Steinerskol
- en i Hurum</b><br>Tlf: +47 32 79 21 90<br>Jeanette Ward &nbsp; +47 94 42 1
- 7 43 &nbsp; <a href='mailto:jeanette.ward@steinerskolen.no'>jeanette.ward@
- steinerskolen.no</a><br></p><p><a href='https://www.denkulturelleskolesekk
- en.no/utforsk-produksjoner-i-dks/?produksjon=21284'>Les meir om produksjon
- en</a></p></body></html>
-LOCATION:Steinerskolen i Hurum – Klasserom
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=21284
-END:VEVENT
+LAST-MODIFIED:20261203T021442Z
 BEGIN:VEVENT
 UID:dks-511469@asker.dks
 DTSTART:20270112T110000Z

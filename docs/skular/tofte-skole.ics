@@ -5,29 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DKS Tofte skole
 X-WR-CALDESC:Den Kulturelle Skolesekken - program for Tofte skole
-LAST-MODIFIED:20261125T100050Z
-BEGIN:VEVENT
-UID:dks-523050@asker.dks
-DTSTART:20261130T083000Z
-DTEND:20261130T090500Z
-SUMMARY:Sharqi Ensemble - Arabisk musikk fra Midtøsten (1.-4. trinn)
-DESCRIPTION:KLASSER\\nTofte skole: 4a (25)\, 3a (26)\, 1a (30)\, 2a (26)\\n
- Totalt: 107 elevar\\n\\nKONTAKT\\nTofte skole\\n  Tlf: +47 32 27 84 13\\n 
-  Anita Olsen  +47 47 64 53 53  anita.olsen@asker.kommune.no\\n\\nINFO\\nht
- tps://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?produksj
- on=24038
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p><b>KLASSER</b></p><p><b>Tofte skole:</b> 4a (25), 3a 
- (26), 1a (30), 2a (26)<br><b>Totalt: 107 elevar</b></p><p><b>KONTAKT</b></
- p><p><b>Tofte skole</b><br>Tlf: +47 32 27 84 13<br>Anita Olsen &nbsp; +47 
- 47 64 53 53 &nbsp; <a href='mailto:anita.olsen@asker.kommune.no'>anita.ols
- en@asker.kommune.no</a><br></p><p><a href='https://www.denkulturelleskoles
- ekken.no/utforsk-produksjoner-i-dks/?produksjon=24038'>Les meir om produks
- jonen</a></p></body></html>
-LOCATION:Tofte skole – Tofte Skole - gymsal
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=24038
-END:VEVENT
+LAST-MODIFIED:20261203T021438Z
 BEGIN:VEVENT
 UID:dks-559579@asker.dks
 DTSTART:20270119T083000Z

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DKS Borgen ungdomsskole
 X-WR-CALDESC:Den Kulturelle Skolesekken - program for Borgen ungdomsskole
-LAST-MODIFIED:20261125T100051Z
+LAST-MODIFIED:20261203T021439Z
 BEGIN:VEVENT
 UID:dks-559432@asker.dks
 DTSTART:20261209T110000Z
@@ -271,9 +271,9 @@ UID:dks-545533@asker.dks
 DTSTART:20270428T080000Z
 DTEND:20270428T100000Z
 SUMMARY:Klasseturen (9. trinn)
-DESCRIPTION:KLASSER\\nSlemmestad ungdomsskole: 9A (28)\, 9B (29)\, VKK 9-10
+DESCRIPTION:KLASSER\\nSlemmestad ungdomsskole: 9A (30)\, 9B (28)\, VKK 9-10
   trinn (12)\\nBorgen ungdomsskole: 9C (29)\, 9D (28)\, VKK 9-10 trinn (17)
- \\nTotalt: 143 elevar\\n\\nKONTAKT\\nSlemmestad ungdomsskole\\n  Tlf: +47 
+ \\nTotalt: 144 elevar\\n\\nKONTAKT\\nSlemmestad ungdomsskole\\n  Tlf: +47 
  31 29 34 40\\n  Christine B. Sund  +47 47 08 77 09  christine.birgitte.sun
  d@asker.kommune.no\\nBorgen ungdomsskole\\n  Tlf: +47 66 71 54 00\\n  Anne
  -Marie Christophersen  +47 99 53 30 36  anne-marie.christophersen@asker.ko
@@ -281,8 +281,8 @@ DESCRIPTION:KLASSER\\nSlemmestad ungdomsskole: 9A (28)\, 9B (29)\, VKK 9-10
  ksjoner-i-dks/?produksjon=24624
 X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  f;font-size:13px'><p><b>KLASSER</b></p><p><b>Slemmestad ungdomsskole:</b> 
- 9A (28), 9B (29), VKK 9-10 trinn (12)<br><b>Borgen ungdomsskole:</b> 9C (2
- 9), 9D (28), VKK 9-10 trinn (17)<br><b>Totalt: 143 elevar</b></p><p><b>KON
+ 9A (30), 9B (28), VKK 9-10 trinn (12)<br><b>Borgen ungdomsskole:</b> 9C (2
+ 9), 9D (28), VKK 9-10 trinn (17)<br><b>Totalt: 144 elevar</b></p><p><b>KON
  TAKT</b></p><p><b>Slemmestad ungdomsskole</b><br>Tlf: +47 31 29 34 40<br>C
  hristine B. Sund &nbsp; +47 47 08 77 09 &nbsp; <a href='mailto:christine.b
  irgitte.sund@asker.kommune.no'>christine.birgitte.sund@asker.kommune.no</a
