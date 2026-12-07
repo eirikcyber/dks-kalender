@@ -5,70 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DKS Mellom-Nes skole
 X-WR-CALDESC:Den Kulturelle Skolesekken - program for Mellom-Nes skole
-LAST-MODIFIED:20261204T090023Z
-BEGIN:VEVENT
-UID:dks-482042@asker.dks
-DTSTART:20261204T074500Z
-DTEND:20261204T083000Z
-SUMMARY:Arkitektens alfabet (3. trinn)
-DESCRIPTION:KLASSER\\nMellom-Nes skole: 3 (22)\\nTotalt: 22 elevar\\n\\nKON
- TAKT\\nMellom-Nes skole\\n  Tlf: +47 97 73 77 35\\n  Kari Ruud  +47 97 73 
- 77 35  kari.ruud@asker.kommune.no\\n\\nINFO\\nhttps://www.denkulturellesko
- lesekken.no/utforsk-produksjoner-i-dks/?produksjon=21284
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p><b>KLASSER</b></p><p><b>Mellom-Nes skole:</b> 3 (22)<
- br><b>Totalt: 22 elevar</b></p><p><b>KONTAKT</b></p><p><b>Mellom-Nes skole
- </b><br>Tlf: +47 97 73 77 35<br>Kari Ruud &nbsp; +47 97 73 77 35 &nbsp; <a
-  href='mailto:kari.ruud@asker.kommune.no'>kari.ruud@asker.kommune.no</a><b
- r></p><p><a href='https://www.denkulturelleskolesekken.no/utforsk-produksj
- oner-i-dks/?produksjon=21284'>Les meir om produksjonen</a></p></body></htm
- l>
-LOCATION:Mellom-Nes skole – Klasserom
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=21284
-END:VEVENT
-BEGIN:VEVENT
-UID:dks-482043@asker.dks
-DTSTART:20261204T085000Z
-DTEND:20261204T093500Z
-SUMMARY:Arkitektens alfabet (3. trinn)
-DESCRIPTION:KLASSER\\nMellom-Nes skole: 3 (22)\\nTotalt: 22 elevar\\n\\nKON
- TAKT\\nMellom-Nes skole\\n  Tlf: +47 97 73 77 35\\n  Kari Ruud  +47 97 73 
- 77 35  kari.ruud@asker.kommune.no\\n\\nINFO\\nhttps://www.denkulturellesko
- lesekken.no/utforsk-produksjoner-i-dks/?produksjon=21284
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p><b>KLASSER</b></p><p><b>Mellom-Nes skole:</b> 3 (22)<
- br><b>Totalt: 22 elevar</b></p><p><b>KONTAKT</b></p><p><b>Mellom-Nes skole
- </b><br>Tlf: +47 97 73 77 35<br>Kari Ruud &nbsp; +47 97 73 77 35 &nbsp; <a
-  href='mailto:kari.ruud@asker.kommune.no'>kari.ruud@asker.kommune.no</a><b
- r></p><p><a href='https://www.denkulturelleskolesekken.no/utforsk-produksj
- oner-i-dks/?produksjon=21284'>Les meir om produksjonen</a></p></body></htm
- l>
-LOCATION:Mellom-Nes skole – Klasserom
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=21284
-END:VEVENT
-BEGIN:VEVENT
-UID:dks-482041@asker.dks
-DTSTART:20261204T103000Z
-DTEND:20261204T111500Z
-SUMMARY:Arkitektens alfabet (3. trinn)
-DESCRIPTION:KLASSER\\nMellom-Nes skole: 3 (21)\\nTotalt: 21 elevar\\n\\nKON
- TAKT\\nMellom-Nes skole\\n  Tlf: +47 97 73 77 35\\n  Kari Ruud  +47 97 73 
- 77 35  kari.ruud@asker.kommune.no\\n\\nINFO\\nhttps://www.denkulturellesko
- lesekken.no/utforsk-produksjoner-i-dks/?produksjon=21284
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p><b>KLASSER</b></p><p><b>Mellom-Nes skole:</b> 3 (21)<
- br><b>Totalt: 21 elevar</b></p><p><b>KONTAKT</b></p><p><b>Mellom-Nes skole
- </b><br>Tlf: +47 97 73 77 35<br>Kari Ruud &nbsp; +47 97 73 77 35 &nbsp; <a
-  href='mailto:kari.ruud@asker.kommune.no'>kari.ruud@asker.kommune.no</a><b
- r></p><p><a href='https://www.denkulturelleskolesekken.no/utforsk-produksj
- oner-i-dks/?produksjon=21284'>Les meir om produksjonen</a></p></body></htm
- l>
-LOCATION:Mellom-Nes skole – Klasserom
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=21284
-END:VEVENT
+LAST-MODIFIED:20261207T062520Z
 BEGIN:VEVENT
 UID:dks-559561@asker.dks
 DTSTART:20270202T084500Z
