@@ -5,73 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DKS Midtbygda barneskole
 X-WR-CALDESC:Den Kulturelle Skolesekken - program for Midtbygda barneskole
-LAST-MODIFIED:20261207T062520Z
-BEGIN:VEVENT
-UID:dks-482024@asker.dks
-DTSTART:20261207T072500Z
-DTEND:20261207T081000Z
-SUMMARY:Arkitektens alfabet (3. trinn)
-DESCRIPTION:KLASSER\\nMidtbygda barneskole: 3A (21)\\nTotalt: 21 elevar\\n\
- \nKONTAKT\\nMidtbygda barneskole\\n  Tlf: +47 31 29 35 00\\n  Foline Geert
- je Ophaug  +47 99 61 72 59  foline.geertje.ophaug@asker.kommune.no\\n\\nIN
- FO\\nhttps://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?p
- roduksjon=21284
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p><b>KLASSER</b></p><p><b>Midtbygda barneskole:</b> 3A 
- (21)<br><b>Totalt: 21 elevar</b></p><p><b>KONTAKT</b></p><p><b>Midtbygda b
- arneskole</b><br>Tlf: +47 31 29 35 00<br>Foline Geertje Ophaug &nbsp; +47 
- 99 61 72 59 &nbsp; <a href='mailto:foline.geertje.ophaug@asker.kommune.no'
- >foline.geertje.ophaug@asker.kommune.no</a><br></p><p><a href='https://www
- .denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?produksjon=21284'
- >Les meir om produksjonen</a></p></body></html>
-LOCATION:Midtbygda barneskole – Klasserom
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=21284
-END:VEVENT
-BEGIN:VEVENT
-UID:dks-482025@asker.dks
-DTSTART:20261207T083000Z
-DTEND:20261207T091500Z
-SUMMARY:Arkitektens alfabet (3. trinn)
-DESCRIPTION:KLASSER\\nMidtbygda barneskole: 3B (23)\\nTotalt: 23 elevar\\n\
- \nKONTAKT\\nMidtbygda barneskole\\n  Tlf: +47 31 29 35 00\\n  Foline Geert
- je Ophaug  +47 99 61 72 59  foline.geertje.ophaug@asker.kommune.no\\n\\nIN
- FO\\nhttps://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?p
- roduksjon=21284
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p><b>KLASSER</b></p><p><b>Midtbygda barneskole:</b> 3B 
- (23)<br><b>Totalt: 23 elevar</b></p><p><b>KONTAKT</b></p><p><b>Midtbygda b
- arneskole</b><br>Tlf: +47 31 29 35 00<br>Foline Geertje Ophaug &nbsp; +47 
- 99 61 72 59 &nbsp; <a href='mailto:foline.geertje.ophaug@asker.kommune.no'
- >foline.geertje.ophaug@asker.kommune.no</a><br></p><p><a href='https://www
- .denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?produksjon=21284'
- >Les meir om produksjonen</a></p></body></html>
-LOCATION:Midtbygda barneskole – Klasserom
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=21284
-END:VEVENT
-BEGIN:VEVENT
-UID:dks-482026@asker.dks
-DTSTART:20261207T110000Z
-DTEND:20261207T114500Z
-SUMMARY:Arkitektens alfabet (3. trinn)
-DESCRIPTION:KLASSER\\nMidtbygda barneskole: 3C (22)\\nTotalt: 22 elevar\\n\
- \nKONTAKT\\nMidtbygda barneskole\\n  Tlf: +47 31 29 35 00\\n  Foline Geert
- je Ophaug  +47 99 61 72 59  foline.geertje.ophaug@asker.kommune.no\\n\\nIN
- FO\\nhttps://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?p
- roduksjon=21284
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p><b>KLASSER</b></p><p><b>Midtbygda barneskole:</b> 3C 
- (22)<br><b>Totalt: 22 elevar</b></p><p><b>KONTAKT</b></p><p><b>Midtbygda b
- arneskole</b><br>Tlf: +47 31 29 35 00<br>Foline Geertje Ophaug &nbsp; +47 
- 99 61 72 59 &nbsp; <a href='mailto:foline.geertje.ophaug@asker.kommune.no'
- >foline.geertje.ophaug@asker.kommune.no</a><br></p><p><a href='https://www
- .denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?produksjon=21284'
- >Les meir om produksjonen</a></p></body></html>
-LOCATION:Midtbygda barneskole – Klasserom
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=21284
-END:VEVENT
+LAST-MODIFIED:20261208T021219Z
 BEGIN:VEVENT
 UID:dks-559583@asker.dks
 DTSTART:20270121T083000Z
