@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DKS Solvang ungdomsskole
 X-WR-CALDESC:Den Kulturelle Skolesekken - program for Solvang ungdomsskole
-LAST-MODIFIED:20261208T090015Z
+LAST-MODIFIED:20261209T113240Z
 BEGIN:VEVENT
 UID:dks-559434@asker.dks
 DTSTART:20261210T110000Z
@@ -67,7 +67,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  asker.kommune.no</a><br></p><p><a href='https://www.denkulturelleskolesekk
  en.no/utforsk-produksjoner-i-dks/?produksjon=25158'>Les meir om produksjon
  en</a></p></body></html>
-LOCATION:Askerbibliotekene – Asker bibliotek
+LOCATION:Solvang ungdomsskole – Klasserom
 URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
  duksjon=25158
 END:VEVENT
@@ -88,7 +88,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  asker.kommune.no</a><br></p><p><a href='https://www.denkulturelleskolesekk
  en.no/utforsk-produksjoner-i-dks/?produksjon=25158'>Les meir om produksjon
  en</a></p></body></html>
-LOCATION:Askerbibliotekene – Asker bibliotek
+LOCATION:Solvang ungdomsskole – Klasserom
 URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
  duksjon=25158
 END:VEVENT
@@ -109,7 +109,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  asker.kommune.no</a><br></p><p><a href='https://www.denkulturelleskolesekk
  en.no/utforsk-produksjoner-i-dks/?produksjon=25158'>Les meir om produksjon
  en</a></p></body></html>
-LOCATION:Askerbibliotekene – Asker bibliotek
+LOCATION:Solvang ungdomsskole – Klasserom
 URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
  duksjon=25158
 END:VEVENT
@@ -130,9 +130,93 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  asker.kommune.no</a><br></p><p><a href='https://www.denkulturelleskolesekk
  en.no/utforsk-produksjoner-i-dks/?produksjon=25158'>Les meir om produksjon
  en</a></p></body></html>
-LOCATION:Askerbibliotekene – Asker bibliotek
+LOCATION:Solvang ungdomsskole – Klasserom
 URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
  duksjon=25158
+END:VEVENT
+BEGIN:VEVENT
+UID:dks-568647@asker.dks
+DTSTART:20270302T100500Z
+DTEND:20270302T113500Z
+SUMMARY:Konspirasjonsverksted (8. trinn)
+DESCRIPTION:KLASSER\\nSolvang ungdomsskole: 8A (24)\\nTotalt: 24 elevar\\n\
+ \nKONTAKT\\nSolvang ungdomsskole\\n  Tlf: +47 66 71 23 50\\n  Heidi Fossne
+ s  +47 47 61 14 24  heidi.fossnes@asker.kommune.no\\n\\nINFO\\nhttps://www
+ .denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?produksjon=21216
+X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
+ f;font-size:13px'><p><b>KLASSER</b></p><p><b>Solvang ungdomsskole:</b> 8A 
+ (24)<br><b>Totalt: 24 elevar</b></p><p><b>KONTAKT</b></p><p><b>Solvang ung
+ domsskole</b><br>Tlf: +47 66 71 23 50<br>Heidi Fossnes &nbsp; +47 47 61 14
+  24 &nbsp; <a href='mailto:heidi.fossnes@asker.kommune.no'>heidi.fossnes@a
+ sker.kommune.no</a><br></p><p><a href='https://www.denkulturelleskolesekke
+ n.no/utforsk-produksjoner-i-dks/?produksjon=21216'>Les meir om produksjone
+ n</a></p></body></html>
+LOCATION:Solvang ungdomsskole
+URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
+ duksjon=21216
+END:VEVENT
+BEGIN:VEVENT
+UID:dks-568648@asker.dks
+DTSTART:20270303T072500Z
+DTEND:20270303T085500Z
+SUMMARY:Konspirasjonsverksted (8. trinn)
+DESCRIPTION:KLASSER\\nSolvang ungdomsskole: 8D (29)\\nTotalt: 29 elevar\\n\
+ \nKONTAKT\\nSolvang ungdomsskole\\n  Tlf: +47 66 71 23 50\\n  Heidi Fossne
+ s  +47 47 61 14 24  heidi.fossnes@asker.kommune.no\\n\\nINFO\\nhttps://www
+ .denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?produksjon=21216
+X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
+ f;font-size:13px'><p><b>KLASSER</b></p><p><b>Solvang ungdomsskole:</b> 8D 
+ (29)<br><b>Totalt: 29 elevar</b></p><p><b>KONTAKT</b></p><p><b>Solvang ung
+ domsskole</b><br>Tlf: +47 66 71 23 50<br>Heidi Fossnes &nbsp; +47 47 61 14
+  24 &nbsp; <a href='mailto:heidi.fossnes@asker.kommune.no'>heidi.fossnes@a
+ sker.kommune.no</a><br></p><p><a href='https://www.denkulturelleskolesekke
+ n.no/utforsk-produksjoner-i-dks/?produksjon=21216'>Les meir om produksjone
+ n</a></p></body></html>
+LOCATION:Solvang ungdomsskole
+URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
+ duksjon=21216
+END:VEVENT
+BEGIN:VEVENT
+UID:dks-568650@asker.dks
+DTSTART:20270304T072500Z
+DTEND:20270304T085500Z
+SUMMARY:Konspirasjonsverksted (8. trinn)
+DESCRIPTION:KLASSER\\nSolvang ungdomsskole: 8B (26)\\nTotalt: 26 elevar\\n\
+ \nKONTAKT\\nSolvang ungdomsskole\\n  Tlf: +47 66 71 23 50\\n  Heidi Fossne
+ s  +47 47 61 14 24  heidi.fossnes@asker.kommune.no\\n\\nINFO\\nhttps://www
+ .denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?produksjon=21216
+X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
+ f;font-size:13px'><p><b>KLASSER</b></p><p><b>Solvang ungdomsskole:</b> 8B 
+ (26)<br><b>Totalt: 26 elevar</b></p><p><b>KONTAKT</b></p><p><b>Solvang ung
+ domsskole</b><br>Tlf: +47 66 71 23 50<br>Heidi Fossnes &nbsp; +47 47 61 14
+  24 &nbsp; <a href='mailto:heidi.fossnes@asker.kommune.no'>heidi.fossnes@a
+ sker.kommune.no</a><br></p><p><a href='https://www.denkulturelleskolesekke
+ n.no/utforsk-produksjoner-i-dks/?produksjon=21216'>Les meir om produksjone
+ n</a></p></body></html>
+LOCATION:Solvang ungdomsskole
+URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
+ duksjon=21216
+END:VEVENT
+BEGIN:VEVENT
+UID:dks-568651@asker.dks
+DTSTART:20270304T100500Z
+DTEND:20270304T113500Z
+SUMMARY:Konspirasjonsverksted (8. trinn)
+DESCRIPTION:KLASSER\\nSolvang ungdomsskole: 8C (26)\\nTotalt: 26 elevar\\n\
+ \nKONTAKT\\nSolvang ungdomsskole\\n  Tlf: +47 66 71 23 50\\n  Heidi Fossne
+ s  +47 47 61 14 24  heidi.fossnes@asker.kommune.no\\n\\nINFO\\nhttps://www
+ .denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?produksjon=21216
+X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
+ f;font-size:13px'><p><b>KLASSER</b></p><p><b>Solvang ungdomsskole:</b> 8C 
+ (26)<br><b>Totalt: 26 elevar</b></p><p><b>KONTAKT</b></p><p><b>Solvang ung
+ domsskole</b><br>Tlf: +47 66 71 23 50<br>Heidi Fossnes &nbsp; +47 47 61 14
+  24 &nbsp; <a href='mailto:heidi.fossnes@asker.kommune.no'>heidi.fossnes@a
+ sker.kommune.no</a><br></p><p><a href='https://www.denkulturelleskolesekke
+ n.no/utforsk-produksjoner-i-dks/?produksjon=21216'>Les meir om produksjone
+ n</a></p></body></html>
+LOCATION:Solvang ungdomsskole
+URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
+ duksjon=21216
 END:VEVENT
 BEGIN:VEVENT
 UID:dks-545534@asker.dks

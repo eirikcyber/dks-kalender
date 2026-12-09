@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DKS Stiftelsen Asker International School
 X-WR-CALDESC:Den Kulturelle Skolesekken - program for Stiftelsen Asker International School
-LAST-MODIFIED:20261208T090016Z
+LAST-MODIFIED:20261209T113241Z
 BEGIN:VEVENT
 UID:dks-559436@asker.dks
 DTSTART:20261211T090000Z
@@ -46,7 +46,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  .no'>james@askeris.no</a><br></p><p><a href='https://www.denkulturelleskol
  esekken.no/utforsk-produksjoner-i-dks/?produksjon=25158'>Les meir om produ
  ksjonen</a></p></body></html>
-LOCATION:Askerbibliotekene – Asker bibliotek
+LOCATION:Stiftelsen Asker International School
 URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
  duksjon=25158
 END:VEVENT
@@ -68,7 +68,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  .no'>james@askeris.no</a><br></p><p><a href='https://www.denkulturelleskol
  esekken.no/utforsk-produksjoner-i-dks/?produksjon=25158'>Les meir om produ
  ksjonen</a></p></body></html>
-LOCATION:Askerbibliotekene – Asker bibliotek
+LOCATION:Stiftelsen Asker International School
 URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
  duksjon=25158
 END:VEVENT
@@ -90,7 +90,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  .no'>james@askeris.no</a><br></p><p><a href='https://www.denkulturelleskol
  esekken.no/utforsk-produksjoner-i-dks/?produksjon=25158'>Les meir om produ
  ksjonen</a></p></body></html>
-LOCATION:Askerbibliotekene – Asker bibliotek
+LOCATION:Stiftelsen Asker International School
 URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
  duksjon=25158
 END:VEVENT

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DKS Torstad ungdomsskole
 X-WR-CALDESC:Den Kulturelle Skolesekken - program for Torstad ungdomsskole
-LAST-MODIFIED:20261208T090016Z
+LAST-MODIFIED:20261209T113240Z
 BEGIN:VEVENT
 UID:dks-560805@asker.dks
 DTSTART:20270120T080000Z
@@ -26,7 +26,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  br></p><p><a href='https://www.denkulturelleskolesekken.no/utforsk-produks
  joner-i-dks/?produksjon=25158'>Les meir om produksjonen</a></p></body></ht
  ml>
-LOCATION:Askerbibliotekene – Asker bibliotek
+LOCATION:Torstad ungdomsskole – Klasserom
 URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
  duksjon=25158
 END:VEVENT
@@ -50,7 +50,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  br></p><p><a href='https://www.denkulturelleskolesekken.no/utforsk-produks
  joner-i-dks/?produksjon=25158'>Les meir om produksjonen</a></p></body></ht
  ml>
-LOCATION:Askerbibliotekene – Asker bibliotek
+LOCATION:Torstad ungdomsskole – Klasserom
 URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
  duksjon=25158
 END:VEVENT
@@ -74,7 +74,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  br></p><p><a href='https://www.denkulturelleskolesekken.no/utforsk-produks
  joner-i-dks/?produksjon=25158'>Les meir om produksjonen</a></p></body></ht
  ml>
-LOCATION:Askerbibliotekene – Asker bibliotek
+LOCATION:Torstad ungdomsskole – Klasserom
 URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
  duksjon=25158
 END:VEVENT
@@ -98,7 +98,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  br></p><p><a href='https://www.denkulturelleskolesekken.no/utforsk-produks
  joner-i-dks/?produksjon=25158'>Les meir om produksjonen</a></p></body></ht
  ml>
-LOCATION:Askerbibliotekene – Asker bibliotek
+LOCATION:Torstad ungdomsskole – Klasserom
 URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
  duksjon=25158
 END:VEVENT
@@ -122,7 +122,7 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  br></p><p><a href='https://www.denkulturelleskolesekken.no/utforsk-produks
  joner-i-dks/?produksjon=25158'>Les meir om produksjonen</a></p></body></ht
  ml>
-LOCATION:Askerbibliotekene – Asker bibliotek
+LOCATION:Torstad ungdomsskole – Klasserom
 URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
  duksjon=25158
 END:VEVENT
