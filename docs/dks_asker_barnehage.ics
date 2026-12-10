@@ -5,51 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DKS Asker barnehage
 X-WR-CALDESC:Den Kulturelle Skolesekken - barnehageprogram i Asker
-LAST-MODIFIED:20261209T113234Z
-BEGIN:VEVENT
-UID:dks-523069@asker.dks
-DTSTART:20261209T080000Z
-DTEND:20261209T083500Z
-SUMMARY:Sharqi Ensemble - Arabisk musikk fra Midtøsten (1.-4. trinn)
-DESCRIPTION:KLASSER\\nJansløkka skole: 4A  (22)\, 4C (21)\, 3A  (19)\, 3B 
- (16)\, 2rød (17)\, 1 grønn (17)\, 2 grønn (17)\\nTotalt: 129 elevar\\n\
- \nKONTAKT\\nJansløkka skole\\n  Tlf: +47 66 71 55 70\\n  Marit Melås  +4
- 7 91 74 46 28  mmelas@asker.kommune.no\\n\\nINFO\\nhttps://www.denkulturel
- leskolesekken.no/utforsk-produksjoner-i-dks/?produksjon=24038
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p><b>KLASSER</b></p><p><b>Jansløkka skole:</b> 4A  (22
- ), 4C (21), 3A  (19), 3B (16), 2rød (17), 1 grønn (17), 2 grønn (17)<br
- ><b>Totalt: 129 elevar</b></p><p><b>KONTAKT</b></p><p><b>Jansløkka skole<
- /b><br>Tlf: +47 66 71 55 70<br>Marit Melås &nbsp; +47 91 74 46 28 &nbsp; 
- <a href='mailto:mmelas@asker.kommune.no'>mmelas@asker.kommune.no</a><br></
- p><p><a href='https://www.denkulturelleskolesekken.no/utforsk-produksjoner
- -i-dks/?produksjon=24038'>Les meir om produksjonen</a></p></body></html>
-LOCATION:Jansløkka skole – Gymsal - Jansløkka Skole
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=24038
-END:VEVENT
-BEGIN:VEVENT
-UID:dks-523070@asker.dks
-DTSTART:20261209T091500Z
-DTEND:20261209T095000Z
-SUMMARY:Sharqi Ensemble - Arabisk musikk fra Midtøsten (1.-4. trinn)
-DESCRIPTION:KLASSER\\nJansløkka skole: 4B (22)\, 3C (20)\, 1rød (17)\, 1 
- blå (17)\, 2 blå (17)\, 1 gul (17)\, 2 gul (17)\\nTotalt: 127 elevar\\n\
- \nKONTAKT\\nJansløkka skole\\n  Tlf: +47 66 71 55 70\\n  Marit Melås  +4
- 7 91 74 46 28  mmelas@asker.kommune.no\\n\\nINFO\\nhttps://www.denkulturel
- leskolesekken.no/utforsk-produksjoner-i-dks/?produksjon=24038
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p><b>KLASSER</b></p><p><b>Jansløkka skole:</b> 4B (22)
- , 3C (20), 1rød (17), 1 blå (17), 2 blå (17), 1 gul (17), 2 gul (17)<br
- ><b>Totalt: 127 elevar</b></p><p><b>KONTAKT</b></p><p><b>Jansløkka skole<
- /b><br>Tlf: +47 66 71 55 70<br>Marit Melås &nbsp; +47 91 74 46 28 &nbsp; 
- <a href='mailto:mmelas@asker.kommune.no'>mmelas@asker.kommune.no</a><br></
- p><p><a href='https://www.denkulturelleskolesekken.no/utforsk-produksjoner
- -i-dks/?produksjon=24038'>Les meir om produksjonen</a></p></body></html>
-LOCATION:Jansløkka skole – Gymsal - Jansløkka Skole
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=24038
-END:VEVENT
+LAST-MODIFIED:20261210T113241Z
 BEGIN:VEVENT
 UID:dks-525705@asker.dks
 DTSTART:20261211T090000Z
