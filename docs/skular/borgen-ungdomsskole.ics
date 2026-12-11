@@ -5,30 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DKS Borgen ungdomsskole
 X-WR-CALDESC:Den Kulturelle Skolesekken - program for Borgen ungdomsskole
-LAST-MODIFIED:20261210T113247Z
-BEGIN:VEVENT
-UID:dks-559433@asker.dks
-DTSTART:20261210T090000Z
-DTEND:20261210T094500Z
-SUMMARY:Bare vent (8. trinn)
-DESCRIPTION:Forfattermøte med Neda Alaei\\n\\nKLASSER\\nBorgen ungdomsskol
- e: 8C (28)\, 8D (29)\\nTotalt: 57 elevar\\n\\nKONTAKT\\nBorgen ungdomsskol
- e\\n  Tlf: +47 66 71 54 00\\n  Anne-Marie Christophersen  +47 99 53 30 36 
-  anne-marie.christophersen@asker.kommune.no\\n\\nINFO\\nhttps://www.denkul
- turelleskolesekken.no/utforsk-produksjoner-i-dks/?produksjon=24899
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p>Forfattermøte med Neda Alaei</p><p><b>KLASSER</b></p
- ><p><b>Borgen ungdomsskole:</b> 8C (28), 8D (29)<br><b>Totalt: 57 elevar</
- b></p><p><b>KONTAKT</b></p><p><b>Borgen ungdomsskole</b><br>Tlf: +47 66 71
-  54 00<br>Anne-Marie Christophersen &nbsp; +47 99 53 30 36 &nbsp; <a href=
- 'mailto:anne-marie.christophersen@asker.kommune.no'>anne-marie.christopher
- sen@asker.kommune.no</a><br></p><p><a href='https://www.denkulturelleskole
- sekken.no/utforsk-produksjoner-i-dks/?produksjon=24899'>Les meir om produk
- sjonen</a></p></body></html>
-LOCATION:Askerbibliotekene – Asker bibliotek
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=24899
-END:VEVENT
+LAST-MODIFIED:20261211T113249Z
 BEGIN:VEVENT
 UID:dks-560817@asker.dks
 DTSTART:20270126T080000Z
