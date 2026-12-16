@@ -5,63 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DKS Asker barnehage
 X-WR-CALDESC:Den Kulturelle Skolesekken - barnehageprogram i Asker
-LAST-MODIFIED:20261211T113246Z
-BEGIN:VEVENT
-UID:dks-525705@asker.dks
-DTSTART:20261211T090000Z
-DTEND:20261211T093500Z
-SUMMARY:Sharqi Ensemble - Arabisk musikk fra Midtøsten (1.-4. trinn)
-DESCRIPTION:KLASSER\\nSætre skole: 4a (19)\, 3a (22)\, 1a (16)\, 2a (21)\\
- nTotalt: 78 elevar\\n\\nKONTAKT\\nSætre skole\\n  Tlf: +47 32 27 83 30\\n
-   Hanne Lien Aaberg  +47 90 96 05 37  hanne.lien.aaberg@asker.kommune.no\\
- n  Linda Syvertsen  +47 40 23 68 60  linda.syvertsen@asker.kommune.no\\n  
- Skjalg Olsen  +47 95 07 47 37  skjalg.flesland.olsen@asker.kommune.no\\n\\
- nINFO\\nhttps://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks
- /?produksjon=24038
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p><b>KLASSER</b></p><p><b>Sætre skole:</b> 4a (19), 3a
-  (22), 1a (16), 2a (21)<br><b>Totalt: 78 elevar</b></p><p><b>KONTAKT</b></
- p><p><b>Sætre skole</b><br>Tlf: +47 32 27 83 30<br>Hanne Lien Aaberg &nbs
- p; +47 90 96 05 37 &nbsp; <a href='mailto:hanne.lien.aaberg@asker.kommune.
- no'>hanne.lien.aaberg@asker.kommune.no</a><br>Linda Syvertsen &nbsp; +47 4
- 0 23 68 60 &nbsp; <a href='mailto:linda.syvertsen@asker.kommune.no'>linda.
- syvertsen@asker.kommune.no</a><br>Skjalg Olsen &nbsp; +47 95 07 47 37 &nbs
- p; <a href='mailto:skjalg.flesland.olsen@asker.kommune.no'>skjalg.flesland
- .olsen@asker.kommune.no</a><br></p><p><a href='https://www.denkulturellesk
- olesekken.no/utforsk-produksjoner-i-dks/?produksjon=24038'>Les meir om pro
- duksjonen</a></p></body></html>
-LOCATION:Sætre skole – Gymsal
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=24038
-END:VEVENT
-BEGIN:VEVENT
-UID:dks-525706@asker.dks
-DTSTART:20261211T103000Z
-DTEND:20261211T110500Z
-SUMMARY:Sharqi Ensemble - Arabisk musikk fra Midtøsten (1.-4. trinn)
-DESCRIPTION:KLASSER\\nSætre skole: 4b (18)\, 3b (22)\, 1b (16)\, 2b (22)\\
- nTotalt: 78 elevar\\n\\nKONTAKT\\nSætre skole\\n  Tlf: +47 32 27 83 30\\n
-   Hanne Lien Aaberg  +47 90 96 05 37  hanne.lien.aaberg@asker.kommune.no\\
- n  Linda Syvertsen  +47 40 23 68 60  linda.syvertsen@asker.kommune.no\\n  
- Skjalg Olsen  +47 95 07 47 37  skjalg.flesland.olsen@asker.kommune.no\\n\\
- nINFO\\nhttps://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks
- /?produksjon=24038
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p><b>KLASSER</b></p><p><b>Sætre skole:</b> 4b (18), 3b
-  (22), 1b (16), 2b (22)<br><b>Totalt: 78 elevar</b></p><p><b>KONTAKT</b></
- p><p><b>Sætre skole</b><br>Tlf: +47 32 27 83 30<br>Hanne Lien Aaberg &nbs
- p; +47 90 96 05 37 &nbsp; <a href='mailto:hanne.lien.aaberg@asker.kommune.
- no'>hanne.lien.aaberg@asker.kommune.no</a><br>Linda Syvertsen &nbsp; +47 4
- 0 23 68 60 &nbsp; <a href='mailto:linda.syvertsen@asker.kommune.no'>linda.
- syvertsen@asker.kommune.no</a><br>Skjalg Olsen &nbsp; +47 95 07 47 37 &nbs
- p; <a href='mailto:skjalg.flesland.olsen@asker.kommune.no'>skjalg.flesland
- .olsen@asker.kommune.no</a><br></p><p><a href='https://www.denkulturellesk
- olesekken.no/utforsk-produksjoner-i-dks/?produksjon=24038'>Les meir om pro
- duksjonen</a></p></body></html>
-LOCATION:Sætre skole – Gymsal
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=24038
-END:VEVENT
+LAST-MODIFIED:20261216T095306Z
 BEGIN:VEVENT
 UID:dks-572326@asker.dks
 DTSTART:20270111T114500Z
