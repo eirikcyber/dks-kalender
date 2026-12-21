@@ -5,32 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:DKS Solvang ungdomsskole
 X-WR-CALDESC:Den Kulturelle Skolesekken - program for Solvang ungdomsskole
-LAST-MODIFIED:20261219T103206Z
-BEGIN:VEVENT
-UID:dks-560810@asker.dks
-DTSTART:20270121T110000Z
-DTEND:20270121T114500Z
-SUMMARY:Sytten snart atten (10. trinn)
-DESCRIPTION:KLASSER\\nSolvang ungdomsskole: 10C (25)\\nTotalt: 25 elevar\\n
- \\nKONTAKT\\nSolvang ungdomsskole\\n  Tlf: +47 66 71 23 50\\n  Heidi Fossn
- es  +47 47 61 14 24  heidi.fossnes@asker.kommune.no\\n\\nINFO\\nhttps://ww
- w.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?produksjon=25158
-X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
- f;font-size:13px'><p><b>KLASSER</b></p><p><b>Solvang ungdomsskole:</b> 10C
-  (25)<br><b>Totalt: 25 elevar</b></p><p><b>KONTAKT</b></p><p><b>Solvang un
- gdomsskole</b><br>Tlf: +47 66 71 23 50<br>Heidi Fossnes &nbsp; +47 47 61 1
- 4 24 &nbsp; <a href='mailto:heidi.fossnes@asker.kommune.no'>heidi.fossnes@
- asker.kommune.no</a><br></p><p><a href='https://www.denkulturelleskolesekk
- en.no/utforsk-produksjoner-i-dks/?produksjon=25158'>Les meir om produksjon
- en</a></p></body></html>
-LOCATION:Solvang ungdomsskole – Klasserom
-URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
- duksjon=25158
-END:VEVENT
+LAST-MODIFIED:20261221T090016Z
 BEGIN:VEVENT
 UID:dks-560811@asker.dks
-DTSTART:20270122T080000Z
-DTEND:20270122T084500Z
+DTSTART:20270120T080000Z
+DTEND:20270120T084500Z
 SUMMARY:Sytten snart atten (10. trinn)
 DESCRIPTION:KLASSER\\nSolvang ungdomsskole: 10A (26)\\nTotalt: 26 elevar\\n
  \\nKONTAKT\\nSolvang ungdomsskole\\n  Tlf: +47 66 71 23 50\\n  Heidi Fossn
@@ -50,8 +29,8 @@ URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
 END:VEVENT
 BEGIN:VEVENT
 UID:dks-560812@asker.dks
-DTSTART:20270122T093000Z
-DTEND:20270122T101500Z
+DTSTART:20270120T093000Z
+DTEND:20270120T101500Z
 SUMMARY:Sytten snart atten (10. trinn)
 DESCRIPTION:KLASSER\\nSolvang ungdomsskole: 10B (21)\\nTotalt: 21 elevar\\n
  \\nKONTAKT\\nSolvang ungdomsskole\\n  Tlf: +47 66 71 23 50\\n  Heidi Fossn
@@ -71,8 +50,8 @@ URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
 END:VEVENT
 BEGIN:VEVENT
 UID:dks-560813@asker.dks
-DTSTART:20270122T110000Z
-DTEND:20270122T114500Z
+DTSTART:20270120T110000Z
+DTEND:20270120T114500Z
 SUMMARY:Sytten snart atten (10. trinn)
 DESCRIPTION:KLASSER\\nSolvang ungdomsskole: 10D (23)\\nTotalt: 23 elevar\\n
  \\nKONTAKT\\nSolvang ungdomsskole\\n  Tlf: +47 66 71 23 50\\n  Heidi Fossn
@@ -81,6 +60,27 @@ DESCRIPTION:KLASSER\\nSolvang ungdomsskole: 10D (23)\\nTotalt: 23 elevar\\n
 X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
  f;font-size:13px'><p><b>KLASSER</b></p><p><b>Solvang ungdomsskole:</b> 10D
   (23)<br><b>Totalt: 23 elevar</b></p><p><b>KONTAKT</b></p><p><b>Solvang un
+ gdomsskole</b><br>Tlf: +47 66 71 23 50<br>Heidi Fossnes &nbsp; +47 47 61 1
+ 4 24 &nbsp; <a href='mailto:heidi.fossnes@asker.kommune.no'>heidi.fossnes@
+ asker.kommune.no</a><br></p><p><a href='https://www.denkulturelleskolesekk
+ en.no/utforsk-produksjoner-i-dks/?produksjon=25158'>Les meir om produksjon
+ en</a></p></body></html>
+LOCATION:Solvang ungdomsskole – Klasserom
+URL:https://www.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?pro
+ duksjon=25158
+END:VEVENT
+BEGIN:VEVENT
+UID:dks-560810@asker.dks
+DTSTART:20270121T110000Z
+DTEND:20270121T114500Z
+SUMMARY:Sytten snart atten (10. trinn)
+DESCRIPTION:KLASSER\\nSolvang ungdomsskole: 10C (25)\\nTotalt: 25 elevar\\n
+ \\nKONTAKT\\nSolvang ungdomsskole\\n  Tlf: +47 66 71 23 50\\n  Heidi Fossn
+ es  +47 47 61 14 24  heidi.fossnes@asker.kommune.no\\n\\nINFO\\nhttps://ww
+ w.denkulturelleskolesekken.no/utforsk-produksjoner-i-dks/?produksjon=25158
+X-ALT-DESC;FMTTYPE=text/html:<html><body style='font-family:Arial,sans-seri
+ f;font-size:13px'><p><b>KLASSER</b></p><p><b>Solvang ungdomsskole:</b> 10C
+  (25)<br><b>Totalt: 25 elevar</b></p><p><b>KONTAKT</b></p><p><b>Solvang un
  gdomsskole</b><br>Tlf: +47 66 71 23 50<br>Heidi Fossnes &nbsp; +47 47 61 1
  4 24 &nbsp; <a href='mailto:heidi.fossnes@asker.kommune.no'>heidi.fossnes@
  asker.kommune.no</a><br></p><p><a href='https://www.denkulturelleskolesekk
